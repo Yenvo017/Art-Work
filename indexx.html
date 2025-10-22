@@ -1,20 +1,66 @@
 <!DOCTYPE html>
 
-<html>
-<head>
-    <title>Inline JavaScript Example</title>
-</head>
-<body>
-    <h1>Hello, World!</h1>
-    <script>
-        alert("Welcome to my website!");
-    </script>
-</body>
-</html>
+<html lang="en">
 
 <head>
-    <title>Art Work Search Engine</title>
+    <title>Open API Project</title>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="css/index.css">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#About">About </a></li>
+                <li><a href="#Gallery">Gallery </a></li>
+                <li><a href="#Collection">Collection </a></li>
+                <li><a href="#Catalog">Projects </a></li>
+                <li><a href="#Information">Connect </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h1>Art Work Search Engine</h1>
+    <script>
+        alert("Welcome to my website!");
+    </script>
+
+    <section id ="About">
+        <h2>About</h2>
+        <p>The two engine below will help you find picture of art pieces and catalog</p>
+    </section>
+     
+    <section id = "Gallery">
+        <ul class="flex-container">
+            <li>
+                <img src="img/waterview.jpg" alt="waterview" height="200">
+                A Sunday on La Grande Jatte — 1884
+            </li>
+
+            <li>
+                <img src="img/bedroom.jpg" alt="bedroom" height="200">
+                La Grande Jatte and The Bedroom
+            </li>
+        </ul>
+
+    </section>
+
+    <section id = "Collection">
+        <label for = "Collection_search">Collection Search:</label><br>
+        <input type="text" id="searchInput" placeholder="Enter art tittle..." />
+        <button id = "button">Search</button>
+        <div id="results"></div>
+    </section>
+
+    <section id = "Catalog">
+        <label for = "Catalog_search">Digital Scholarly Catalogs:</label><br>
+        <button type = "Search">Search</button>
+    </section>
+   
+    <script src="/indexx.js"></script>
+
+</body>
+
+

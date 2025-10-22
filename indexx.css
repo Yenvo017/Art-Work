@@ -1,0 +1,22 @@
+body {
+    background-color: rgb(238, 242, 242);
+    color: rgb(45, 45, 197);
+    font-family: "Verdana";
+    font-size: 20px;
+}
+
+header{
+    position:sticky;
+    top: 0;
+    background-color: rgb(175, 175, 235);
+    padding: 5px;
+}
+
+header nav ul li {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    list-style-type: none;
+    list-style-type
+}
+
