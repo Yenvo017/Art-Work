@@ -5,7 +5,7 @@
 <head>
     <title>Open API Project</title>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="indexx.css">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 
@@ -15,21 +15,20 @@
             <ul>
                 <li><a href="#About">About </a></li>
                 <li><a href="#Gallery">Gallery </a></li>
-                <li><a href="#Collection">Collection </a></li>
-                <li><a href="#Catalog">Projects </a></li>
-                <li><a href="#Information">Connect </a></li>
+                <li><a href="#TitleSearch">Art Title Search </a></li>
+                <li><a href="#ImageSearch">Art Image Search</a></li>
             </ul>
         </nav>
     </header>
 
     <h1>Art Work Search Engine</h1>
-    <script>
-        alert("Welcome to my website!");
-    </script>
+
+     <main id="results"></main>
 
     <section id ="About">
         <h2>About</h2>
-        <p>The two engine below will help you find picture of art pieces and catalog</p>
+        <p>The two engine below will help you find art pieces. The first engine will give you a list of art titles related to a characteristic that you are looking for and the second engine will give you the artists, art titles and the images. Enjoy example art pieces below!
+        </p>
     </section>
      
     <section id = "Gallery">
@@ -47,18 +46,29 @@
 
     </section>
 
-    <section id = "Collection">
-        <label for = "Collection_search">Collection Search:</label><br>
-        <input type="text" id="searchInput" placeholder="Enter art tittle..." />
+    <section id = "TitleSearch">
+        <label for = "collectionSearch">Art Title Search:</label><br>
+        <input type="text" id="collectionSearch" placeholder="Enter art title..." />
         <button id = "button">Search</button>
-        <div id="results"></div>
+        <button id="clearBtn">Clear</button>
+        <div id="titleSec">
+            <ul>
+
+            </ul>
+        </div>
     </section>
 
-    <section id = "Catalog">
-        <label for = "Catalog_search">Digital Scholarly Catalogs:</label><br>
-        <button type = "Search">Search</button>
+    <section id = "ImageSearch">
+        <label for = "catalogSearch">Art Image Search:</label><br>
+        <input type="text" id="catalogSearch" placeholder="Enter search..." />
+        <button id = "buttonTwo">Search</button>
+        <output name="result" for="a b"></output>
+        <button id="clearBtnTwo">Clear</button>
+        <div id="output"></div>
+        
     </section>
    
+
     <script src="/indexx.js"></script>
 
 </body>

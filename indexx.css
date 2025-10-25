@@ -12,11 +12,55 @@ header{
     padding: 5px;
 }
 
+header nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    list-style-type: none;
+}
+
 header nav ul li {
     display: flex;
     justify-content: center;
     gap: 15px;
     list-style-type: none;
     list-style-type
+}
+
+#Gallery{
+    text-align: left; /*center title*/
+    list-style-type: none;
+    background-color: rgb(234, 152, 209);
+    box-shadow: 0 2px 5px rgb(70, 69, 69);
+}
+
+#Gallery img{
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-left: 0;
+}
+
+#Gallery li {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+} 
+
+#Gallery ul {
+    list-style-type: none;
+}
+
+
+input {
+    font-family: "Verdana";
+    font-size: 20px;
+    color: rgb(45, 45, 197);
 }
 
